@@ -1,0 +1,10 @@
+{
+  "negative_controls": 22,
+  "negative_rejected": 22,
+  "positive_controls": 2,
+  "positive_accepted": 2,
+  "all_expectations_met": true,
+  "databases_unchanged": true,
+  "v1_snapshot_constant_passed": true,
+  "v2_snapshot_constant_passed": false
+}

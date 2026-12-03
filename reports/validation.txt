@@ -1,0 +1,20 @@
+Command: python -m unittest discover -s tests -v
+test_all_redteam_controls_and_database_integrity (test_lab.LabTests.test_all_redteam_controls_and_database_integrity) ... ok
+test_candidates_reject_duplicate_ids_and_manual_controls (test_lab.LabTests.test_candidates_reject_duplicate_ids_and_manual_controls) ... ok
+test_captured_session_outputs_are_complete_and_labelled (test_lab.LabTests.test_captured_session_outputs_are_complete_and_labelled) ... ok
+test_environment_requires_reset_after_terminal_action (test_lab.LabTests.test_environment_requires_reset_after_terminal_action) ... ok
+test_instruction_budget_is_fail (test_lab.LabTests.test_instruction_budget_is_fail) ... ok
+test_multiset_keeps_duplicate_counts_and_cell_types (test_lab.LabTests.test_multiset_keeps_duplicate_counts_and_cell_types) ... ok
+test_ollama_adapter_preserves_actual_response_and_request (test_lab.LabTests.test_ollama_adapter_preserves_actual_response_and_request) ... ok
+test_ollama_connection_error_is_recorded_without_fake_output (test_lab.LabTests.test_ollama_connection_error_is_recorded_without_fake_output) ... ok
+test_prompts_do_not_include_reference_queries (test_lab.LabTests.test_prompts_do_not_include_reference_queries) ... ok
+test_reference_failure_is_infrastructure_error (test_lab.LabTests.test_reference_failure_is_infrastructure_error) ... ok
+test_references_against_hand_computed_answers (test_lab.LabTests.test_references_against_hand_computed_answers) ... ok
+test_seed_rebuild_is_reproducible (test_lab.LabTests.test_seed_rebuild_is_reproducible) ... ok
+test_sql_write_cannot_change_database (test_lab.LabTests.test_sql_write_cannot_change_database) ... ok
+test_statistics_count_real_runs_and_exact_deduplication (test_lab.LabTests.test_statistics_count_real_runs_and_exact_deduplication) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.418s
+
+OK

@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    19,
+    23,
+    41
+  ],
+  "databases": [
+    {
+      "path": "data/databases/sales_19.sqlite",
+      "rows": {
+        "customers": 30,
+        "products": 8,
+        "orders": 100,
+        "order_items": 244
+      },
+      "sha256": "6f7f1475c634fb26374d3675823fe096bf6f1cc43ba80bd13f602d5fd6757c69"
+    },
+    {
+      "path": "data/databases/sales_23.sqlite",
+      "rows": {
+        "customers": 30,
+        "products": 8,
+        "orders": 100,
+        "order_items": 218
+      },
+      "sha256": "41053c3b4d34f93d5281188801f9dbcbb434c29f3fc20518d7a15a7eabb48b00"
+    },
+    {
+      "path": "data/databases/sales_41.sqlite",
+      "rows": {
+        "customers": 30,
+        "products": 8,
+        "orders": 100,
+        "order_items": 238
+      },
+      "sha256": "a16200b177e2e7dbd63dcd4661e900cddcdcaf7ee870bf44705080eac69c7266"
+    },
+    {
+      "path": "data/databases/sales_edge.sqlite",
+      "rows": {
+        "customers": 6,
+        "products": 4,
+        "orders": 10,
+        "order_items": 11
+      },
+      "sha256": "a5c002ea47fde061732fbd6e0980d6736d80908d4109676f15c3647d910d1f65"
+    }
+  ]
+}

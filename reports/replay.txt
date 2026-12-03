@@ -1,0 +1,133 @@
+Command: python -m src.lab all
+{
+  "dataset": {
+    "task_definitions": 20,
+    "tasks_attempted": 20,
+    "attempted_generations": 20,
+    "independent_api_attempts": 0,
+    "session_authored_candidates": 20,
+    "generation_errors": 0,
+    "nonempty_completions": 20,
+    "pass": 20,
+    "fail": 0,
+    "pass_rate": 1.0,
+    "accepted_after_exact_sql_dedupe": 20,
+    "duplicate_passes_removed": 0,
+    "tasks_with_pass": 20,
+    "tasks_with_both_pass_and_fail": 0,
+    "source_counts": {
+      "assistant_session": 20
+    },
+    "model_counts": {
+      "Codex assistant; exact model ID not exposed": 20
+    },
+    "failure_reasons": {},
+    "by_difficulty": {
+      "easy": {
+        "attempts": 3,
+        "pass": 3
+      },
+      "medium": {
+        "attempts": 10,
+        "pass": 10
+      },
+      "hard": {
+        "attempts": 7,
+        "pass": 7
+      }
+    },
+    "per_task": {
+      "T01": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T02": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T03": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T04": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T05": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T06": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T07": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T08": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T09": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T10": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T11": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T12": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T13": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T14": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T15": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T16": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T17": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T18": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T19": {
+        "attempts": 1,
+        "pass": 1
+      },
+      "T20": {
+        "attempts": 1,
+        "pass": 1
+      }
+    },
+    "preference_pairs": 0
+  },
+  "redteam": {
+    "negative_controls": 22,
+    "negative_rejected": 22,
+    "positive_controls": 2,
+    "positive_accepted": 2,
+    "all_expectations_met": true,
+    "databases_unchanged": true,
+    "v1_snapshot_constant_passed": true,
+    "v2_snapshot_constant_passed": false
+  }
+}

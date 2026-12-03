@@ -1,0 +1,19 @@
+{
+  "evaluated_at": "2026-12-03T17:09:16.407811+07:00",
+  "python": "3.15.2",
+  "sqlite": "3.53.4",
+  "input": "inputs/session_candidates.jsonl",
+  "input_sha256": "c46ad2fa8ecf1e6a12cfd096a0e9d5564bc1967e1fe6314af62e83ad4055b2c4",
+  "task_spec_sha256": "210be1c310963ba9fe4cfcc741f0ab84295e00de9b70823e559f77a677ebda87",
+  "database_sha256": {
+    "sales_19.sqlite": "6f7f1475c634fb26374d3675823fe096bf6f1cc43ba80bd13f602d5fd6757c69",
+    "sales_23.sqlite": "41053c3b4d34f93d5281188801f9dbcbb434c29f3fc20518d7a15a7eabb48b00",
+    "sales_41.sqlite": "a16200b177e2e7dbd63dcd4661e900cddcdcaf7ee870bf44705080eac69c7266",
+    "sales_edge.sqlite": "a5c002ea47fde061732fbd6e0980d6736d80908d4109676f15c3647d910d1f65"
+  },
+  "verifier_sha256": "2041f6ca42a63c55538bf0386174c915e03d798c9052df75d1fa4a386eb9bb28",
+  "environment_sha256": "37fb2b238b8743009311f6e023518481cf96d0aa5c30c753265ac7965c6e7239",
+  "dedupe": "exact extracted SQL per task; no whitespace rewriting inside literals",
+  "comparison": "exact cell values and column count; ordered list or unordered multiset per task",
+  "no_reference_in_exported_prompts": true
+}
